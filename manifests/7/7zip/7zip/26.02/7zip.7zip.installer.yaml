@@ -114,7 +114,7 @@ Installers:
     DefaultInstallLocation: '%ProgramFiles(x86)%\7-Zip'
 - Architecture: x64
   InstallerType: wix
-  InstallerUrl: https://github.com/ip7z/7zip/releases/download22/26.02/7z2602-x64.msi
+  InstallerUrl: https://github.com/ip7z/7zip/releases/download/26.02/7z2602-x64.msi
   InstallerSha256: DB407A4F6D4999E5C7BC00CE8A882BE94717B56E7FA68140FE3F12605D91643E
   InstallerSwitches:
     InstallLocation: INSTALLDIR="<INSTALLPATH>"

@@ -63,7 +63,7 @@ Installers:
     SilentWithProgress: /S
     InstallLocation: /D="<INSTALLPATH>"
   ProductCode: 7-Zip
-- Architecture: x64
+- Architecture: x86
   InstallerType: exe
   InstallerUrl: https://github.com/ip7z/7zip/releases/download/26.02/7z2602-x64.exe
   InstallerSha256: 6745FA76DC2EA031596D8678F6F6B99C3C1B435B4164A63485ADBBC7B8D82EF0

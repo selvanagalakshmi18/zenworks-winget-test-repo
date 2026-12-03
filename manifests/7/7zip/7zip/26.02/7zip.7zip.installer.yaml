@@ -113,16 +113,14 @@ Installers:
   InstallationMetadata:
     DefaultInstallLocation: '%ProgramFiles(x86)%\7-Zip'
 - Architecture: x64
-  InstallerType: wix
-  InstallerUrl: https://github.com/ip7z/7zip/releases/download/26.02/7z2602-x64.msi
-  InstallerSha256: DB407A4F6D4999E5C7BC00CE8A882BE94717B56E7FA68140FE3F12605D91643E
-  InstallerSwitches:
-    InstallLocation: INSTALLDIR="<INSTALLPATH>"
-  ProductCode: '{23170F69-40C1-2702-2602-000001000000}'
+  NestedInstallerFiles:
+  - RelativeFilePath: VNC-Viewer-7.15.1-Windows-en-64bit.msi
+  InstallerUrl: https://downloads.realvnc.com/download/file/viewer.files/VNC-Viewer-7.15.1-Windows-msi.zip
+  InstallerSha256: 87D11921CA0256587C73A47B61B53FACA752FD76752BB9701E1670855F57E40E
+  ProductCode: '{637CD4E0-1F61-43F1-91C0-9423CED3E820}'
   AppsAndFeaturesEntries:
-  - DisplayName: 7-Zip 26.02 (x64 edition)
-    ProductCode: '{23170F69-40C1-2702-2602-000001000000}'
-    UpgradeCode: '{23170F69-40C1-2702-0000-000004000000}'
+  - ProductCode: '{637CD4E0-1F61-43F1-91C0-9423CED3E820}'
+    UpgradeCode: '{FF5C1C64-EE36-4671-8B8F-4C4944DCC330}'
   InstallationMetadata:
     DefaultInstallLocation: '%ProgramFiles%\7-Zip'
 ManifestType: installer
